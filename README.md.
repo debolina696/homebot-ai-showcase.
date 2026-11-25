@@ -90,6 +90,13 @@ Built with **React 18**, **Three.js (WebGL)**, **HTML5 Vector Canvas**, and **Sh
 ## 🔒 Security & Privacy Notice
 * All proprietary CAD calculation algorithms, Vastu logic, and frontend components are minified and bundled via Rollup/Vite.
 * Payment credentials and API secrets are isolated server-side via environment variables.
+## 👤 Author & Contact
+
+* **Author / Lead Engineer:** **Debolina Sorkhel**
+* **Email:** [debolina696@gmail.com](mailto:debolina696@gmail.com)
+* **GitHub:** [@debolina696](https://github.com/debolina696)
+* **Live Web App:** [https://homebot-ai-studio.vercel.app](https://homebot-ai-studio.vercel.app)
+
 
 ---
 
