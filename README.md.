@@ -1,19 +1,29 @@
 # 🏛️ HomeBot AI — Luxury Interior CAD Studio & Commerce Platform
 
-[![Live Application](https://img.shields.io/badge/Live%20App-Vercel%20Production-success?style=for-the-badge&logo=vercel)](https://homebot-ai-studio.vercel.app)
+[![Live Application](https://img.shields.io/badge/Live%20App-Google%20Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://homebot-ai-studio.firebaseapp.com/)
 [![React 18](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react)](https://react.dev)
 [![Three.js](https://img.shields.io/badge/Three.js-WebGL%203D-black?style=for-the-badge&logo=three.js)](https://threejs.org)
 [![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?style=for-the-badge&logo=vite)](https://vitejs.dev)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com)
-[![PWA Ready](https://img.shields.io/badge/PWA-Installable%20App-BA7517?style=for-the-badge&logo=pwa)](https://homebot-ai-studio.vercel.app)
+[![PWA Ready](https://img.shields.io/badge/PWA-Installable%20App-BA7517?style=for-the-badge&logo=pwa)](https://homebot-ai-studio.firebaseapp.com/)
 
-> **Live Production URL:** https://homebot-ai-studio.onrender.com/
+> **Live Production URL:** [https://homebot-ai-studio.firebaseapp.com/](https://homebot-ai-studio.firebaseapp.com/)  
+> *(Alternative mirror: [https://homebot-ai-studio.web.app/](https://homebot-ai-studio.web.app/))*
+
+---
+
+## 👤 Author & Contact
+
+* **Author / Lead Engineer:** **Debolina Sorkhel**
+* **Email:** [debolina696@gmail.com](mailto:debolina696@gmail.com)
+* **GitHub:** [@debolina696](https://github.com/debolina696)
+* **Live Web App:** [https://homebot-ai-studio.firebaseapp.com/](https://homebot-ai-studio.firebaseapp.com/)
 
 ---
 
 ## 🌟 Overview
 
-**HomeBot AI** is an AI architectural studio and luxury interior commerce platform designed for contemporary Indian living. It bridges architectural blueprints, photorealistic 3D visualization, Vedic Vastu Shastra consultation, and high-end furniture procurement.
+**HomeBot AI** is an AI architectural studio and luxury interior commerce platform designed for contemporary Indian living. It bridges architectural blueprints, photorealistic 3D visualization, Vedic Vastu Shastra consultation, and high-end furniture procurement into a unified digital workspace.
 
 Built with **React 18**, **Three.js (WebGL)**, **HTML5 Vector Canvas**, and **SheetJS**, HomeBot AI provides an all-in-one digital studio for homeowners, interior architects, and real estate developers.
 
@@ -83,20 +93,13 @@ Built with **React 18**, **Three.js (WebGL)**, **HTML5 Vector Canvas**, and **Sh
 | **Voice & Speech** | Web Speech API (SpeechRecognition & SpeechSynthesis) |
 | **Data Processing & PDF** | SheetJS (XLSX), jsPDF, Canvas-Confetti |
 | **Backend & Payments** | Python Flask, Razorpay API, Google Gemini AI API |
-| **Deployment & Hosting** | Vercel Edge Network (Global CDN, SSL) |
+| **Deployment & Hosting** | Google Cloud Firebase Edge CDN (Permanent SSL) |
 
 ---
 
 ## 🔒 Security & Privacy Notice
 * All proprietary CAD calculation algorithms, Vastu logic, and frontend components are minified and bundled via Rollup/Vite.
 * Payment credentials and API secrets are isolated server-side via environment variables.
-## 👤 Author & Contact
-
-* **Author / Lead Engineer:** **Debolina Sorkhel**
-* **Email:** [debolina696@gmail.com](mailto:debolina696@gmail.com)
-* **GitHub:** [@debolina696](https://github.com/debolina696)
-* **Live Web App:** https://homebot-ai-studio.onrender.com/
-
 
 ---
 
